@@ -1,0 +1,667 @@
+body {
+  background-color: rgb(75, 69, 69);
+  margin: 0;
+}
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+}
+.contact {
+  display: flex;
+  align-items: center;
+  color: white;
+  gap: 10px;
+}
+.contact i {
+  color: #f1c40f;
+  font-size: 25px;
+}
+.contact h5 {
+  margin: 0;
+  font-size: 12px;
+  letter-spacing: 1px;
+  line-height: 30px;
+}
+
+.contact p {
+  margin: 0;
+  font-size: 14px;
+  color: #ddd;
+}
+.Details {
+  display: flex;
+  justify-content: space-between;
+  margin: auto;
+  align-items: center;
+  width: 1100px;
+  height: 80px;
+  background-color: white;
+  border-radius: 8px;
+  padding: 0 25px;
+}
+.menu a {
+  margin-right: 25px;
+  color: #5c5454;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.menu a:hover {
+  color: black;
+}
+.icons i {
+  padding: 0 25px;
+  border-left: 1px solid #ddd;
+  color: #5c5454;
+  cursor: pointer;
+}
+.icons i:hover {
+  color: black;
+}
+.info {
+  display: flex;
+  flex-direction: column;
+  position: fixed; 
+  top: 55%;
+  right: 20px;
+  transform: translateY(-50%);
+  width: 60px;
+  z-index: 999;
+  float: none;
+  background-color: white;
+  align-items: center;
+  border-radius: 8px;
+  color: #5c5454;
+  cursor: pointer;
+  margin-right: 20px;
+  align-items: center;
+}
+
+.exicons {
+  font-size: 18px;
+  width: 40px;
+  height: 50px;
+  margin: 8px 0;
+  border-bottom: 1px solid #ddd;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.exicons:hover {
+  background: #f2f6ff;
+  color: #2f65ff;
+}
+.caption {
+  animation: slideTop 2s infinite;
+}
+@keyframes slideTop {
+  0% {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0%);
+    opacity: 1;
+  }
+}
+#main {
+  margin-bottom: 0;
+  font-size: 20px;
+  color: white;
+  font-weight: 50;
+  margin-top: 70px;
+}
+#tagline {
+  margin-top: 0;
+  font-size: 50px;
+  color: white;
+  font-weight: 700;
+}
+#around {
+  display: flex;
+  width: 230px;
+  height: 60px;
+  font-size: 15px;
+  font-weight: 800;
+  background-color: white;
+  border-radius: 35px;
+  color: #5c5454;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  animation: slideUp 1s ease-out forwards;
+}
+@keyframes slideUp {
+  0% {
+    transform: translateY(50px);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+#around:hover {
+  width: 270px;
+  letter-spacing: 2px;
+}
+.hero {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  background-image: url("https://static.investindia.gov.in/s3fs-public/2024-12/consw.png");
+  background-size: cover;
+  background-position: center;
+  overflow: hidden;
+}
+
+.hero-img {
+  height: 100vh;
+  object-fit: cover;
+}
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.55);
+  z-index: 2;
+}
+.intro {
+  background-color: white;
+  height: 300px;
+  display: flex;
+}
+.introduction {
+  padding: 40px;
+  border-right: 1px solid rgb(247, 244, 244);
+}
+.introduction i {
+  font-size: 40px;
+  color: #333;
+  margin-bottom: 40px;
+}
+.introduction h4 {
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+.introduction p {
+  font-size: 14px;
+  color: #777;
+  line-height: 22px;
+}
+.introduction a {
+  color: #f1c40f;
+}
+.section {
+  display: flex;
+  width: 100%;
+  height: 500px;
+  background-color: #faf7f7;
+}
+.image {
+  width: 50%;
+}
+.image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: translateX(-100%);
+  opacity: 0;
+  animation: slideLeft 2s infinite;
+}
+@keyframes slideLeft {
+  0% {
+    transform: translateX(-100%);
+    opacity: 0;
+  }
+  100% {
+    transform: translateX(5%);
+    opacity: 1;
+  }
+}
+.content {
+  width: 50%;
+  padding: 80px;
+}
+.sec-title {
+  font-size: 12px;
+  letter-spacing: 3px;
+  margin-top: 20px;
+  color: #aaa;
+}
+.content h2 {
+  font-size: 34px;
+  margin: 10px 0;
+  font-weight: 700;
+}
+.subtitle {
+  color: #999;
+  margin-bottom: 25px;
+}
+.sec-content {
+  width: 100%;
+  max-width: 100%;
+  border-top: 1px solid #ccbfbf;
+  height: 3px;
+  margin-bottom: 25px;
+}
+
+.point {
+  display: block;
+  padding: 15px 0;
+  width: 100%;
+  height: 70px;
+  border-bottom: 1px solid #ccbfbf;
+  color: #888;
+  font-size: 15px;
+  cursor: pointer;
+}
+.dots {
+  letter-spacing: 3px;
+  color: #888;
+  font-weight: bold;
+  padding-right: 10px;
+}
+.gallery {
+  padding-top: 60px;
+  padding-left: 70px;
+  padding-right: 70px;
+  background-color: white;
+  padding-bottom: 100px;
+}
+
+.letter-space {
+  letter-spacing: 3px;
+  font-size: 12px;
+}
+
+.gallery-img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.load-btn {
+  background: #f4ce19;
+  border: none;
+  padding: 14px 35px;
+  border-radius: 30px;
+  font-weight: 600;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+.brand {
+  position: relative;
+  height: 500px;
+  width: 100%;
+  background-image: url("https://t3.ftcdn.net/jpg/02/36/70/10/360_F_236701017_QMtG6NTtzG9EiyBSQ7AQJZnoi9qUVWVm.jpg");
+  overflow: hidden;
+  background-repeat: no-repeat;
+  background-size: cover;
+  z-index: 1;
+}
+.brand-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    120deg,
+    rgba(248, 217, 61, 0.95) 0%,
+    rgba(252, 222, 71, 0.95) 50%,
+    rgba(43, 42, 42, 0.9) 40%,
+    rgba(44, 44, 44, 0.9) 100%
+  );
+  z-index: 1;
+}
+
+.brand-images {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin-left: 70px;
+  margin-right: 70px;
+  padding-bottom: 130px;
+}
+.brand-images img {
+  height: 70px;
+  filter: brightness(0) invert(1);
+}
+.testimonial {
+  position: relative;
+  background-color: white;
+  height: 550px;
+  margin-top: -180px;
+  margin-left: 100px;
+  margin-right: 100px;
+  margin-bottom: -150px;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: 5px 10px 10px rgb(211, 205, 205);
+  animation: slide 2s infinite;
+}
+@keyframes slide {
+  0% {
+    transform: translateY(50px);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+.test-content {
+  padding-top: 100px;
+  text-align: center;
+}
+.test-content h6 {
+  font-size: 20px;
+  letter-spacing: 3px;
+  color: #a79d9d;
+}
+.test-content h3 {
+  font-size: 30px;
+  font-weight: bold;
+  color: #5c5454;
+}
+.carousel {
+  width: 70%;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#testimonialCarousel {
+  margin-top: 30px;
+}
+
+.carousel-item p {
+  color: #777;
+  max-width: 700px;
+  margin: auto;
+  padding-bottom: 15px;
+}
+.Responsive {
+  background: #fff;
+  padding: 200px 0 80px;
+  z-index: 1;
+}
+.feature-list {
+  list-style: none;
+  padding: 0;
+  align-items: end;
+}
+
+.feature-list li {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  margin-bottom: 20px;
+  font-weight: 600;
+  color: #7a7474;
+  text-align: right;
+  cursor: pointer;
+}
+.feature-list li:hover {
+  color: black;
+}
+
+.feature-content h3 {
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: #423f3f;
+}
+
+.feature-content p {
+  color: #777;
+  line-height: 1.7;
+}
+
+.promo-card {
+  margin-left: 50px;
+}
+.statistics {
+  position: relative;
+  height: 600px;
+  background-image: url("https://wallpapers.com/images/hd/silhouette-construction-workers-zbf1w86pg3o3730z.jpg");
+  background-size: cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+.sta-container {
+  position: absolute;
+  inset: 0;
+  background: rgba(241, 196, 15, 0.9);
+  z-index: 1;
+}
+.sta-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  color: #fff;
+  width: 100%;
+  padding: 0 20px;
+}
+.sta-title {
+  letter-spacing: 3px;
+  font-size: 13px;
+  margin-bottom: 10px;
+  margin-top: 70px;
+}
+.sta-content h1 {
+  font-size: 42px;
+  font-weight: 800;
+  margin-bottom: 100px;
+}
+.sta-row {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  width: 80%;
+  margin: 0 auto;
+}
+.sta-cnt {
+  min-width: 150px;
+  text-align: center;
+}
+
+.sta-cnt h2 {
+  font-size: 48px;
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+.sta-cnt p {
+  letter-spacing: 2px;
+  font-size: 13px;
+}
+.divide {
+  width: 1px;
+  height: 60px;
+  background: rgba(255, 255, 255, 0.4);
+}
+.news-card {
+  border: none;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  height: 100%;
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+  width: 25%;
+}
+.caro-container {
+  position: relative;
+  height: 1000px;
+  background-color: white;
+  padding-top: 80px;
+  z-index: 1;
+}
+
+#newsCarousel {
+  max-width: 1140px; 
+  margin: 0 auto; 
+}
+#newsCarousel .carousel-item .row {
+  justify-content: center;
+}
+
+.contact-section {
+  position: relative; 
+  margin-top: -300px; 
+  padding: 80px 0;
+  background: #fff;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15); 
+  margin-left: 70px;
+  margin-right: 70px;
+  z-index: 10;
+  border-radius: 20px; 
+}
+
+.contact-section h2 {
+  font-weight: 700;
+  color: #333;
+}
+
+.contact-section h2 span {
+  font-weight: 300;
+  color: #777;
+}
+
+.form-label {
+  font-weight: 600;
+  color: #555;
+}
+
+.custom-input {
+  border-radius: 2px;
+  height: 45px;
+  border: 1px solid #e1e1e1;
+}
+
+textarea.custom-input {
+  height: auto;
+}
+
+.send-btn {
+  background: #f1c40f;
+  color: white;
+  padding: 12px 35px;
+  border-radius: 30px;
+  font-weight: 600;
+  border: none;
+}
+
+.send-btn:hover {
+  background: #d4ac0d;
+}
+
+.contact-info {
+  padding-left: 30px;
+}
+
+.info-item {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 25px;
+}
+
+.info-item i {
+  font-size: 22px;
+  color: #999;
+  margin-right: 15px;
+  min-width: 25px;
+}
+
+.info-item h6 {
+  font-weight: 700;
+  margin-bottom: 5px;
+  color: #444;
+}
+
+.info-item p {
+  margin: 0;
+  color: #777;
+  font-size: 15px;
+}
+.form-label i {
+  color: #d4ac0d;
+  padding-left: 10px;
+}
+.footer-container {
+  position: relative;
+  background-image: url("https://img.freepik.com/free-photo/construction-site-sunset_23-2152006125.jpg?semt=ais_hybrid&w=740&q=80");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.footer-overlay {
+  background: rgba(0, 0, 0, 0.75);
+  padding: 80px 0;
+}
+.footer-sec {
+  display: flex;
+  justify-content: space-around;
+  padding-bottom: 70px;
+}
+.jevelian {
+  width: 300px;
+  height: 300px;
+  color: white;
+  padding-top: 80px;
+}
+.foot-content {
+  color: white;
+}
+.foot-desc {
+  color: white;
+  line-height: 30px;
+  font-weight: lighter;
+}
+.foot-icon {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.foot-cont {
+  font-size: 22px;
+  font-weight: bold;
+  color: white;
+  padding-bottom: 15px;
+}
+.cont-info {
+  font-size: 15px;
+  font-weight: lighter;
+  padding-bottom: 12px;
+}
+.foot-images {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.footer-img {
+  width: 100%;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.foot-end {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 70px;
+  background-color: white;
+}
